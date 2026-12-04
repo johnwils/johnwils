@@ -1,4 +1,4 @@
-I make small apps and dev tools.
+I make apps and dev tools.
 
 - [Index 9](https://index9.dev): Mac apps, via my [Homebrew tap](https://github.com/johnwils/homebrew-tap)
 - [grok-consult](https://github.com/index9-org/grok-consult): a Grok Build plugin
