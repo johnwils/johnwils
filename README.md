@@ -5,4 +5,4 @@ I make small apps and dev tools.
 - [voice-agent-caller-tests](https://github.com/johnwils/voice-agent-caller-tests) ([write-up](https://jdwilson.ca/voice-agent))
 - [bcrypt-salt](https://github.com/johnwils/bcrypt-salt) and [basis-extension](https://github.com/johnwils/basis-extension)
 
-Day job: lead developer at Sessionwire. [jdwilson.ca](https://www.jdwilson.ca) · [@JohnnerWilson](https://x.com/JohnnerWilson)
+Lead developer at Sessionwire. [jdwilson.ca](https://www.jdwilson.ca) · [@JohnnerWilson](https://x.com/JohnnerWilson)
